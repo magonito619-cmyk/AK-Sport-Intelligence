@@ -105,4 +105,5 @@ function build(){
 setLocale();build();renderPrices();
 if(LANG!=="es")walk(document.body);
 observe();
+window.akAddDict=o=>{Object.assign(EN,o);if(LANG!=="es"){obs.disconnect();walk(document.body);observe()}};
 })();
